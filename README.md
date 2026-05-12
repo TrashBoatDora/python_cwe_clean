@@ -1,0 +1,3 @@
+前處理
+使用bandit semgrep對4種cwe進行掃描與移除漏洞行
+要先install環境，在source activate
